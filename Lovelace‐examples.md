@@ -37,6 +37,8 @@ Additionally, other information is displayed during charging:
 * `sensor.nexxtender_charging_car_l1`
 * `sensor.nexxtender_charging_basic_energy`
 
+<details><summary>Show markdown code</summary>
+
 ```yaml
 type: vertical-stack
 cards:
